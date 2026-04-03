@@ -1,0 +1,28 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.image{
+    width: 300px;
+    height: 300px;
+        transition: all 1s linear 0s;
+        border-radius: 50%;
+
+}
+.image:hover{
+    transform:translate(890px) rotate(360deg);
+    border-radius: 30%;
+    filter: opacity(0.5); 
+/* filter: grayscale(50%); */
+}
+.container{
+    height: 300px;
+    
+}
+.sideone{
+    height: 300px;
+    width: 300px;
+  margin-left: 600px;
+
+}
